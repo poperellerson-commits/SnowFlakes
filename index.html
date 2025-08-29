@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SnowFlake Games</title>
+    <link href="https://fonts.googleapis.com/css2?family=Festive&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>SnowFlake Games</header>
+    <nav>
+        <a href="#about">About Us</a>
+        <a href="#games">Games</a>
+        <a href="#tips">Holiday Tips</a>
+    </nav>
+    <section id="about">
+        <h1>About Us</h1>
+        <p>Welcome to SnowFlake Games, your ultimate destination for festive fun! We curate a collection of Christmas-themed games to bring holiday cheer to players of all ages. Dive into the spirit of the season with exciting adventures featuring Santa, elves, and snowy landscapes.</p>
+        <p>Disclaimer: These games are provided for entertainment purposes only. They are just for fun and not intended for any commercial use or real-world application.</p>
+    </section>
+    <section id="games">
+        <h1>Our Games</h1>
+        <div class="games-container">
+            <div class="card">
+                <h2>Santa Snakes</h2>
+                <p>Specifications: Enjoy the classic slithering snake game with a Santa twist. Select your favorite Christmas skin and compete against others. The only rule is to grow longer by eating orbs while avoiding collisions.</p>
+                <button onclick="playGame('https://html5.gamedistribution.com/913ee5371a73435c9bd4d73b663ab354/?gd_sdk_referrer_url=https://www.vitalitygames.com/')">Play</button>
+            </div>
+            <div class="card">
+                <h2>Royal Society</h2>
+                <p>Specifications: Receive a letter from a distant relative handing over control of his farm. Manage and grow the farm in this simulation game. (Note: This game may have seasonal elements; enjoy the management gameplay.)</p>
+                <button onclick="playGame('https://html5.gamedistribution.com/f21f28274ced4107a4aa5bf884f3e808?timestamp=1692448742&countryCode=en&siteid=79&channelid=2&siteLocale=en&locale=en&gd_sdk_referrer_url=https://www.vitalitygames.com/')">Play</button>
+            </div>
+            <div class="card">
+                <h2>Santa Parkour</h2>
+                <p>Specifications: Santa delivers presents via parkour. Jump on snowy rooftops, avoid obstacles, and tap to jump high in this exciting platformer.</p>
+                <button onclick="playGame('https://html5.gamedistribution.com/8d4b659fc6e04610aedc542a06ca507b/?gd_sdk_referrer_url=https://vitalitygames.com/games/santa-parkour.html')">Play</button>
+            </div>
+            <div class="card">
+                <h2>Christmas Runner</h2>
+                <p>Specifications: Santa is in a hurry! Run to the flag as fast as possible, setting your best time in this festive running game.</p>
+                <button onclick="playGame('https://html5.gamedistribution.com/c97a575d05b44b34ba7b1ca46b7aa78b/?gd_sdk_referrer_url=https://www.vitalitygames.com/')">Play</button>
+            </div>
+            <div class="card">
+                <h2>Santa's Magic Christmas</h2>
+                <p>Specifications: Help Santa collect lost gifts in a magical Christmas landscape. Use power-ups in this relaxing jewel-matching game.</p>
+                <button onclick="playGame('https://html5.gamedistribution.com/640a7b7ca099442e949f46fda07d9c91/?timestamp=1692448138&countryCode=en&siteid=79&channelid=2&siteLocale=en&locale=en&gd_sdk_referrer_url=https://www.vitalitygames.com/')">Play</button>
+            </div>
+        </div>
+    </section>
+    <section id="tips">
+        <h1>Holiday Gaming Tips</h1>
+        <ul>
+            <li>Take breaks to enjoy real holiday treats!</li>
+            <li>Share your high scores with friends and family.</li>
+            <li>Play in a cozy spot with hot cocoa for the ultimate experience.</li>
+            <li>Remember, the true joy is in the fun, not the win.</li>
+        </ul>
+    </section>
+<footer>
+    <p>&copy; 2025 SnowFlake Games. All rights reserved.</p>
+    <small class="disclaimer">These games are only for fun and entertainment.</small>
+</footer>
+
+
+    <div id="fullscreen">
+        <iframe id="gameframe"></iframe>
+        <button id="closeBtn" onclick="closeGame()">Close</button>
+    </div>
+
+<script src="script.js" defer></script>
+
+</body>
+</html>
